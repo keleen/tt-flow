@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "plannedOpenSourceBaselines": [
+    {
+      "id": "superpowers-methodology-skills",
+      "name": "Superpowers methodology Skills",
+      "sourceRepository": "https://github.com/obra/superpowers",
+      "versionOrTag": "v6.3.0",
+      "commit": "pin tag commit during import",
+      "license": "MIT",
+      "status": "planned"
+    },
+    {
+      "id": "open-design-figma-implement-design",
+      "name": "Open Design figma-implement-design",
+      "sourceRepository": "Open Design",
+      "versionOrTag": "commit:e11616da3dddc89e7181153a7cbe07d1a938e6c2",
+      "commit": "e11616da3dddc89e7181153a7cbe07d1a938e6c2",
+      "license": "Apache-2.0",
+      "status": "planned"
+    },
+    {
+      "id": "microsoft-playwright-cli-skill",
+      "name": "Microsoft Playwright CLI Skill",
+      "sourceRepository": "Microsoft Playwright CLI Skill",
+      "versionOrTag": "v0.1.18",
+      "commit": "ca196c297169a494ee5517584883eada60dc8d0e",
+      "license": "Apache-2.0",
+      "status": "planned"
+    },
+    {
+      "id": "pixelmatch",
+      "name": "pixelmatch",
+      "sourceRepository": "https://github.com/mapbox/pixelmatch",
+      "versionOrTag": "v7.2.0",
+      "commit": "pin release commit during dependency installation",
+      "license": "ISC",
+      "status": "planned"
+    }
+  ],
+  "introducedEntries": []
+}
